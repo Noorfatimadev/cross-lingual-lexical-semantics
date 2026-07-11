@@ -3,7 +3,7 @@
 
 ## Data
 
-Assignment data path on Fox:
+data path on Fox:
 
 `/fp/projects01/ec403/IN5550/obligatories/2`
 
