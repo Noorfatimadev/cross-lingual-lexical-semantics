@@ -1,0 +1,5 @@
+*.pt
+results_task_b_best/*/model.pt
+results_task_b/*/model.pt
+.ipynb_checkpoints/
+models/b2_train_en_de_es/model.pt.part.*

@@ -1,0 +1,26 @@
+Starting job 3133455 on c1-5 on Fox at Sat Mar 14 02:21:01 CET 2026
+
+
+Job 3133455 consumed 0.8 billing hours from project ec403.
+
+Submitted 2026-03-14T02:21:00; waited 0.0 seconds in the queue after becoming eligible to run.
+
+Requested wallclock time: 24.0 hours
+Elapsed wallclock time:   7.9 minutes
+
+Job was cancelled.
+
+Task and CPU statistics:
+ID             CPUs  Tasks  CPU util                Start  Elapsed  Exit status
+3133455           2            0.0 %  2026-03-14T02:21:00  475.0 s  0
+3133455.batch     2      1    86.7 %  2026-03-14T02:21:00  476.0 s  Signal 15
+
+Used CPU time:   13.7 CPU minutes
+Unused CPU time: 2.1 CPU minutes
+
+Memory statistics, in GiB:
+ID              Alloc   Usage
+3133455          24.0        
+3133455.batch    24.0     8.8
+
+Job 3133455 completed at Sat Mar 14 02:28:58 CET 2026

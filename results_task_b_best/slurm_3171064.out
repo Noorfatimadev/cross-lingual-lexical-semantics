@@ -1,0 +1,100 @@
+Starting job 3171064 on gpu-1 on Fox at Wed Mar 18 10:26:49 CET 2026
+
+Epoch 01/5 | train_loss=0.0912 | dev_loss=0.0930 | dev_alpha=0.4801 | dev_acc=0.7215
+Epoch 02/5 | train_loss=0.0584 | dev_loss=0.0926 | dev_alpha=0.4725 | dev_acc=0.7098
+Epoch 03/5 | train_loss=0.0446 | dev_loss=0.0844 | dev_alpha=0.4307 | dev_acc=0.7463
+Epoch 04/5 | train_loss=0.0349 | dev_loss=0.0954 | dev_alpha=0.4438 | dev_acc=0.6728
+Epoch 05/5 | train_loss=0.0269 | dev_loss=0.0988 | dev_alpha=0.4640 | dev_acc=0.6403
+Saved model: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b1_train_en/model.pt
+Saved history: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b1_train_en/history.csv
+en: alpha=0.5638 acc=0.4932
+de: alpha=0.2526 acc=0.5085
+zh: alpha=0.6148 acc=0.8370
+es: alpha=0.4999 acc=0.5467
+ru: alpha=0.1849 acc=0.6637
+no: alpha=0.4801 acc=0.7215
+Saved: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b1_train_en_eval_all_langs.csv
+Epoch 01/5 | train_loss=0.0876 | dev_loss=0.0937 | dev_alpha=0.4820 | dev_acc=0.6822
+Epoch 02/5 | train_loss=0.0524 | dev_loss=0.0937 | dev_alpha=0.4724 | dev_acc=0.6490
+Epoch 03/5 | train_loss=0.0388 | dev_loss=0.0942 | dev_alpha=0.4418 | dev_acc=0.6607
+Epoch 04/5 | train_loss=0.0301 | dev_loss=0.1155 | dev_alpha=0.4424 | dev_acc=0.5564
+Epoch 05/5 | train_loss=0.0242 | dev_loss=0.1060 | dev_alpha=0.4460 | dev_acc=0.6326
+Saved model: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b1_train_de/model.pt
+Saved history: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b1_train_de/history.csv
+en: alpha=0.5907 acc=0.5243
+de: alpha=0.6538 acc=0.6132
+zh: alpha=0.4994 acc=0.7167
+es: alpha=0.4097 acc=0.4816
+ru: alpha=0.4238 acc=0.6177
+no: alpha=0.4820 acc=0.6822
+Saved: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b1_train_de_eval_all_langs.csv
+Epoch 01/5 | train_loss=0.0458 | dev_loss=0.0955 | dev_alpha=0.3575 | dev_acc=0.7124
+Epoch 02/5 | train_loss=0.0286 | dev_loss=0.1017 | dev_alpha=0.3695 | dev_acc=0.6736
+Epoch 03/5 | train_loss=0.0257 | dev_loss=0.1076 | dev_alpha=0.3146 | dev_acc=0.6759
+Epoch 04/5 | train_loss=0.0229 | dev_loss=0.0977 | dev_alpha=0.2413 | dev_acc=0.7130
+Epoch 05/5 | train_loss=0.0214 | dev_loss=0.0958 | dev_alpha=0.2373 | dev_acc=0.7361
+Saved model: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b1_train_zh/model.pt
+Saved history: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b1_train_zh/history.csv
+en: alpha=0.5166 acc=0.4772
+de: alpha=0.4232 acc=0.5458
+zh: alpha=0.3415 acc=0.7597
+es: alpha=0.3897 acc=0.4863
+ru: alpha=0.3015 acc=0.6303
+no: alpha=0.3695 acc=0.6736
+Saved: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b1_train_zh_eval_all_langs.csv
+Epoch 01/5 | train_loss=0.0934 | dev_loss=0.1104 | dev_alpha=0.4688 | dev_acc=0.6406
+Epoch 02/5 | train_loss=0.0617 | dev_loss=0.1100 | dev_alpha=0.4160 | dev_acc=0.5421
+Epoch 03/5 | train_loss=0.0481 | dev_loss=0.1185 | dev_alpha=0.4281 | dev_acc=0.5216
+Epoch 04/5 | train_loss=0.0368 | dev_loss=0.1126 | dev_alpha=0.4613 | dev_acc=0.5390
+Epoch 05/5 | train_loss=0.0279 | dev_loss=0.1121 | dev_alpha=0.4203 | dev_acc=0.5617
+Saved model: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b1_train_es/model.pt
+Saved history: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b1_train_es/history.csv
+en: alpha=0.4947 acc=0.3828
+de: alpha=0.4590 acc=0.4908
+zh: alpha=0.3959 acc=0.5388
+es: alpha=0.6146 acc=0.4953
+ru: alpha=0.4096 acc=0.5969
+no: alpha=0.4688 acc=0.6406
+Saved: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b1_train_es_eval_all_langs.csv
+Epoch 01/5 | train_loss=0.0849 | dev_loss=0.1037 | dev_alpha=0.5117 | dev_acc=0.6043
+Epoch 02/5 | train_loss=0.0560 | dev_loss=0.0843 | dev_alpha=0.5684 | dev_acc=0.6950
+Epoch 03/5 | train_loss=0.0440 | dev_loss=0.1000 | dev_alpha=0.4756 | dev_acc=0.6159
+Epoch 04/5 | train_loss=0.0341 | dev_loss=0.1032 | dev_alpha=0.5021 | dev_acc=0.6000
+Epoch 05/5 | train_loss=0.0270 | dev_loss=0.1118 | dev_alpha=0.4786 | dev_acc=0.5577
+Saved model: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b2_train_en_de_es/model.pt
+Saved history: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b2_train_en_de_es/history.csv
+en: alpha=0.5700 acc=0.5119
+de: alpha=0.5669 acc=0.5851
+zh: alpha=0.6203 acc=0.7070
+es: alpha=0.6282 acc=0.5000
+ru: alpha=0.4136 acc=0.5995
+no: alpha=0.5684 acc=0.6950
+Saved: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b2_train_en_de_es_eval_all_langs.csv
+Saved: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/task_b_b1_matrix.csv
+Saved: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/task_b_b2_vs_best_b1.csv
+Saved: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/task_b_summary.md
+Task B experiments complete.
+
+Job 3171064 consumed 53.6 billing hours from project ec403.
+
+Submitted 2026-03-18T10:26:47; waited 2.0 seconds in the queue after becoming eligible to run.
+
+Requested wallclock time: 8.0 hours
+Elapsed wallclock time:   2.8 hours
+
+Job exited normally.
+
+Task and CPU statistics:
+ID             CPUs  Tasks  CPU util                Start  Elapsed  Exit status
+3171064           4            0.0 %  2026-03-18T10:26:49    2.8 h  0
+3171064.batch     4      1    33.6 %  2026-03-18T10:26:49    2.8 h  0
+
+Used CPU time:   3.8 CPU hours
+Unused CPU time: 7.5 CPU hours
+
+Memory statistics, in GiB:
+ID              Alloc   Usage
+3171064          32.0        
+3171064.batch    32.0     4.6
+
+Job 3171064 completed at Wed Mar 18 13:16:03 CET 2026

@@ -1,0 +1,26 @@
+Starting job 3133458 on gpu-1 on Fox at Sat Mar 14 02:30:26 CET 2026
+
+
+Job 3133458 consumed 0.9 billing hours from project ec403.
+
+Submitted 2026-03-14T02:30:22; waited 4.0 seconds in the queue after becoming eligible to run.
+
+Requested wallclock time: 12.0 hours
+Elapsed wallclock time:   2.8 minutes
+
+Job was cancelled.
+
+Task and CPU statistics:
+ID             CPUs  Tasks  CPU util                Start  Elapsed  Exit status
+3133458           4            0.0 %  2026-03-14T02:30:26  170.0 s  0
+3133458.batch     4      1    29.5 %  2026-03-14T02:30:26  171.0 s  Signal 15
+
+Used CPU time:   3.4 CPU minutes
+Unused CPU time: 8.0 CPU minutes
+
+Memory statistics, in GiB:
+ID              Alloc   Usage
+3133458          32.0        
+3133458.batch    32.0     1.5
+
+Job 3133458 completed at Sat Mar 14 02:33:19 CET 2026

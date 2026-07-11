@@ -1,0 +1,14 @@
+Epoch 01/5 | train_loss=0.0695 | dev_loss=0.1037 | dev_alpha=0.4411 | dev_acc=0.6955
+Epoch 02/5 | train_loss=0.0396 | dev_loss=0.0983 | dev_alpha=0.4206 | dev_acc=0.7065
+Epoch 03/5 | train_loss=0.0282 | dev_loss=0.1027 | dev_alpha=0.4454 | dev_acc=0.6354
+Epoch 04/5 | train_loss=0.0214 | dev_loss=0.0945 | dev_alpha=0.4601 | dev_acc=0.6516
+Epoch 05/5 | train_loss=0.0170 | dev_loss=0.0990 | dev_alpha=0.4341 | dev_acc=0.6302
+Saved model: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b/b2_train_en_de_es/model.pt
+Saved history: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b/b2_train_en_de_es/history.csv
+en: alpha=0.5353 acc=0.4660
+de: alpha=0.5798 acc=0.5529
+zh: alpha=0.5182 acc=0.6469
+es: alpha=0.4811 acc=0.4740
+ru: alpha=0.4268 acc=0.5641
+no: alpha=0.4601 acc=0.6516
+Saved: /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b/b2_train_en_de_es_eval_all_langs.csv

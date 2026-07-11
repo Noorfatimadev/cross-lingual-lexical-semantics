@@ -1,0 +1,3 @@
+nohup: ignoring input
+/fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/run_task_b.sh: line 53: 2319255 Killed                  python3 train_wic.py --train_path "${TRAIN}" --dev_path "${NO_DEV}" --model_name_or_path "${BEST_MODEL}" --pooling "${BEST_POOLING}" --loss "${BEST_LOSS}" --epochs "${BEST_EPOCHS}" --batch_size "${BEST_BATCH_SIZE}" --lr "${BEST_LR}" --head_hidden "${BEST_HEAD_HIDDEN}" --dropout "${BEST_DROPOUT}" --seed "${BEST_SEED}" --run_name "${RUN}" --save_dir "${OUT}"
+     2319256 Done                    | tee "${OUT}/${RUN}.log"

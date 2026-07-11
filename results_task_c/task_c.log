@@ -1,0 +1,62 @@
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_vx=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for this output (/cluster/software/EL9/lmod/lmod/init/bash)
+Shell debugging restarted
++ unset __lmod_vx
++ set -euo pipefail
++ BASE=/fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2
++ BLIND_GZ=/fp/projects01/ec403/IN5550/obligatories/2/blind_test.jsonl.gz
++ BLIND_JSONL=/fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_c/blind_test.jsonl
++ MODEL_CKPT=/fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b2_train_en_de_es/model.pt
++ OUT_JSONL=/fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_c/pred_blind.jsonl
++ mkdir -p /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_c
++ module purge
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
++ module load nlpl-pytorch/2.6.0-foss-2024a-cuda-12.6.0-Python-3.12.3
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
++ module load nlpl-transformers/4.55.4-foss-2024a-Python-3.12.3
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
++ module load nlpl-accelerate/1.9.0-foss-2024a-Python-3.12.3
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
++ export PYTHONNOUSERSITE=1
++ PYTHONNOUSERSITE=1
++ export NO_TORCH_COMPILE=1
++ NO_TORCH_COMPILE=1
++ gzip -cd /fp/projects01/ec403/IN5550/obligatories/2/blind_test.jsonl.gz
++ python3 predict.py --model_ckpt /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_b_best/b2_train_en_de_es/model.pt --input_path /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_c/blind_test.jsonl --output_path /fp/homes01/u01/ec-noorf/IN5550-Oblig1/Oblig2/results_task_c/pred_blind.jsonl
+Terminated
